@@ -43,5 +43,6 @@ Sur les premiers drafts d'_Entreprise_, nous utilisons deux polices :
 ## Exemples
 
 On se dirige vers quelque chose comme : 
+![](https://framapic.org/PZBUnCBaDzaJ/lcicZZssCH0y)
 ![](https://framapic.org/gTwgldKMyRZQ/FjGMrN3lTyoQ)
 A noter que ce n'est qu'une direction générale et non pas une maquette définitive, tous commentaires sont bienvenus.
