@@ -24,3 +24,24 @@ Quelques modifications ont été faites et les polices ne sont donc pas utilisé
 Afin de démarquer les verticales, nous utilisons la police `TeX Gyre Adventor` dans sa version normale.
 
 ![](https://framapic.org/N1mLWWvf2Hdk/m1IDUA9l5SIa)
+
+
+## Typographie
+
+Sur les premiers drafts d'_Entreprise_, nous utilisons deux polices : 
+- [Source Sans Pro](https://www.fontsquirrel.com/fonts/source-sans-pro) en `16px` pour le corps, qui est déjà utilisée sur [data.gouv.fr](data.gouv.fr)
+- [TeX Gyre Adventor](https://www.fontsquirrel.com/fonts/tex-gyre-adventor) pour les titres (proportions à déterminer).
+
+
+## Couleurs
+
+`#4FA8E4` _Picton blue_ : couleur principale  
+`#373C42` _Tuna_ : titres  
+`#000000` _Black_ : texte
+
+
+## Exemples
+
+On se dirige vers quelque chose comme : 
+![](https://framapic.org/gTwgldKMyRZQ/FjGMrN3lTyoQ)
+A noter que ce n'est qu'une direction générale et non pas une maquette définitive, tous commentaires sont bienvenus.
