@@ -4,7 +4,7 @@ Cette page a pour but de mettre en communs des éléments graphiques qui pourron
 
 ## Logo
 
-A l'heure actuelle, le logo data.gouv.fr est composé des polices _Century Gothic_ et _Times New Roman. Or il serait de meilleur goût d'être représenté par un logo aux polices libres qui pourraient ensuite être réutilisées dans l'identité visuelle des plateformes.
+A l'heure actuelle, le logo data.gouv.fr est composé des polices _Century Gothic_ et _Times New Roman_. Or il serait de meilleur goût d'être représenté par un logo aux polices libres qui pourraient ensuite être réutilisées dans l'identité visuelle des plateformes.
 Provisoirement, nous utiliserons [TeX Gyre Adventor](https://www.fontsquirrel.com/fonts/tex-gyre-adventor) en gras et [Nimbus Roman No9 L](https://www.fontsquirrel.com/fonts/nimbus-roman-no9-l) pour le logo.
 
 
