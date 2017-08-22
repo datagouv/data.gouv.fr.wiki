@@ -14,6 +14,7 @@ Les dépôts git des différents projets:
 - [udata-piwik](https://github.com/opendatateam/udata-piwik)
 - [croquemort](https://github.com/opendatateam/croquemort)
 - [GeoZones](https://github.com/etalab/geozones)
+- [Geohisto](https://github.com/etalab/geohisto)
 - [GeoLogos](https://github.com/etalab/geologos)
 
 Channel gitter:
