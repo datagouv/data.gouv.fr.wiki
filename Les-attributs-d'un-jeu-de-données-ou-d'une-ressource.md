@@ -31,3 +31,7 @@ Ce sont des champs par conventions plutôt que des champs formels.
 
 #### Conventions connues/utilisées
 
+- `check:status`: le code HTTP retourné par la dernière vérification de l'URL de la ressource
+- `check:date`: la date de la dernière vérification de l'URL de la ressource
+- `check:available`: booléen indiquant la disponibilité de l'URL de la ressource lors de sa dernière vérification
+- `check:checker`: indique si un vérificateur de lien particulier doit être utilisé pour cette ressource (ex : `no_check` pour une ressource qui ne doit pas être vérifiée)
