@@ -21,7 +21,7 @@ Quelques modifications ont été faites et les polices ne sont donc pas utilisé
 
 ### Verticales
 
-Afin de démarquer les verticales, nous utilisons la police `TeX Gyre Adventor` dans sa version normale.
+Afin de démarquer les verticales, nous utilisons la police `Evolventa` dans sa version normale.
 
 ![](https://framapic.org/N1mLWWvf2Hdk/m1IDUA9l5SIa)
 
