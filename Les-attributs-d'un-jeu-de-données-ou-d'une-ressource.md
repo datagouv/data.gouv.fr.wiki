@@ -21,3 +21,13 @@ Ce sont des champs par conventions plutôt que des champs formels.
 - `remote_url` URL de consultation du jeu de données sur la plateforme distante (en cas de moissonnage CKAN)
 
 ## Ressource
+
+### Champs de base
+
+### Les "`extras`"
+
+L'attribut `extras` permet de stocker librement des valeurs arbitraires.
+Ce sont des champs par conventions plutôt que des champs formels.
+
+#### Conventions connues/utilisées
+
