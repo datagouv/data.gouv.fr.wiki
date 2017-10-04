@@ -6,3 +6,5 @@ Le code source de data.gouv.fr se trouve par ici :
 - [Le thème datagouvfr](https://github.com/etalab/udata-gouvfr)
 
 🗺 [En savoir plus sur la plate-forme, son architecture et les services utilisés](Liens-utiles).
+
+[Quelques procédures utiles pour les développeurs](Procédures-de-développement).
