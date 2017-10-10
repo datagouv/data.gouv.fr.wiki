@@ -11,3 +11,5 @@ Cette page est destinée à décrire les typologies récurrentes de prises de co
 # Mon jeu de données a été supprimé
 
 # Comment mon organisation peut devenir _service public certifié_ ?
+
+# Où trouver la liste des EPCI / départements / régions ?
