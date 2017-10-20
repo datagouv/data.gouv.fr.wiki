@@ -35,3 +35,24 @@ Ce sont des champs par conventions plutôt que des champs formels.
 - `check:date`: la date de la dernière vérification de l'URL de la ressource
 - `check:available`: booléen indiquant la disponibilité de l'URL de la ressource lors de sa dernière vérification
 - `check:checker`: indique si un vérificateur de lien particulier doit être utilisé pour cette ressource (ex : `no_check` pour une ressource qui ne doit pas être vérifiée)
+
+
+#### Exemples
+
+```json
+{
+  "check:available": true, 
+  "check:date": "2017-10-20T15:38:18.452680", 
+  "check:status": 200, 
+  "check:url": "http://files.data.gouv.fr/sirene/sirene_2017291_E_Q.zip"
+}
+```
+
+```json
+{
+  "check:available": false, 
+  "check:date": "2017-10-20T15:38:18.452680", 
+  "check:status": 404, 
+  "check:url": "http://files.data.gouv.fr/no_file_here"
+}
+```
