@@ -1,0 +1,17 @@
+## administratif
+
+### badge
+
+### emails
+
+### slack
+
+### github
+
+## moments
+
+- **lundi 15:00** réunion équipe plateforme sur framatalk (entre 30 minutes et 1 heure)
+- **mardi 11:30** réunion d'équipe etalab
+- **mardi 14:30 (1 semaine sur 2)** sprint planning 
+- **mercredi 12:00** stand-up de l'incubateurs
+- **vendredi après-midi** friday lab
