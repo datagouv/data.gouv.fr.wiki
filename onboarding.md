@@ -15,3 +15,13 @@
 - **mardi 14:30 (1 semaine sur 2)** sprint planning 
 - **mercredi 12:00** stand-up de l'incubateurs
 - **vendredi après-midi** friday lab
+
+## communication
+
+- freshdesk
+- slack
+  - #startup-datagouv
+  - #datagouv-utilisateurs
+- [forum etalab](http://forum.etalab.gouv.fr/)
+- twitter
+  - @datagouvfr
