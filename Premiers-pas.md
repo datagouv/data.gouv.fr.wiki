@@ -19,7 +19,7 @@
 
 ### github
 
-## moments
+## rituels
 
 - **lundi 15:00** réunion équipe plateforme sur framatalk (entre 30 minutes et 1 heure)
    - déroulé du pad
