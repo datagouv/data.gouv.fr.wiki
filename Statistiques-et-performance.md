@@ -1,1 +1,1 @@
-- [https://stats.data.gouv.fr/index.php?module=CoreHome&action=index&idSite=1&period=day&date=yesterday#?idSite=1&period=day&date=yesterday&category=General_Actions&subcategory=Actions_SubmenuPageTitles](Pages les plus longues à générer)
+- [Pages les plus longues à générer](https://stats.data.gouv.fr/index.php?module=CoreHome&action=index&idSite=1&period=day&date=yesterday#?idSite=1&period=day&date=yesterday&category=General_Actions&subcategory=Actions_SubmenuPageTitles)
