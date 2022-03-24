@@ -1,4 +1,4 @@
-# Kafka architecture
+# Architecture Kafka
 
 Lors du passage à [udata 4](), nous nous sommes approchés d'une architecture temps-réel avec un gestionnaire de message : [Kafka](https://kafka.apache.org/documentation.html).
 
@@ -34,6 +34,7 @@ Le document doit être un object sérialisable en json. Le champ `meta` doit con
    * `index`
    * `reindex`
    * `unindex`
+
 Ce champ sert à discriminer entre une indexation, une suppression d'index ou une réindexation dans un nouvel index (précisé dans `meta`).
 
 ## Résilience
