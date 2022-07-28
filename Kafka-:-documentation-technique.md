@@ -31,6 +31,8 @@ La structure des messages Kafka envoyés est la suivante :
 
 Le document doit être un object sérialisable en json. Le champ `meta` doit contenir au moins un `message_type` et peut contenir d'autres informations. Par exemple, dans le cadre d'un message d'indexation, nous avons en `meta`: `'index': 'dataset-2022-02-22'`.
 
+De nombreux exemples de messages utilisés dans notre infra des données sont disponibles [dans ce fichier d'exemple](https://github.com/etalab/udata-event-orchestration/blob/master/testing/messages.json), utilisé pour les tests.
+
 * Le `message_type défini pour l'indexation peut prendre l'une des valeurs suivantes :
    * `index`
    * `reindex`
