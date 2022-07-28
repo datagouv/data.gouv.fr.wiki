@@ -11,16 +11,17 @@ L'architecture sera plus complète avec l'ajout d'autres services additionnels d
 ## Messages Kafka
 
 Différents services peuvent utiliser différents `topics`.
-Les `topics` utilisés par le producteur udata lors de la mise à jour d'un document sont les suivants:
-- `dataset`
-- `reuse`
-- `organization`
+Les `topics` utilisés par le producteur udata lors de la mise à jour d'un document suivent les schémas suivants:
+- `{UDATA_INSTANCE_NAME}.{SUBJECT}.{ACTION}`
+- ex: `udata.reuse.index`
+- ex: `demo.dataset.unindex`
+- ex: `demo.organization.reindex`
 
 La structure des messages Kafka envoyés est la suivante :
 ```
 {
     'service': 'udata',
-    'data': document,
+    'value': document,
     'meta': {
         'message_type': 'index',
         ...
@@ -41,10 +42,10 @@ Ce champ sert à discriminer entre une indexation, une suppression d'index ou un
 
 Si le consommateur Kafka est cassé, Kafka stocke les nouveaux messages produits dans une queue, en l'attente qu'ils soient consommés de nouveau.
 
-Si pour une raison ou une autre (le producteur, le `zookeeper`, le `broker`, etc. est down), il faut s'assurer qu'on soit résilient, par exemple en pouvant renvoyer les messages lorsque le système est restauré.
+Si pour une raison ou une autre il y a une perte de messages (le producteur, le `zookeeper`, le `broker`, etc. est down), il faut s'assurer qu'on soit résilient, par exemple en pouvant renvoyer les messages lorsque le système est restauré.
 
 Dans la cas du service de recherche, une commande existe dans udata pour la réindexation de documents depuis une certaine date. Voir la [documentation correspondante](https://udata.readthedocs.io/en/latest/administrative-tasks/#reindexing-data).
 
 ## Monitoring
 
-*Left to do*
+Un Control Center est déployé sur les différents environnements. Il permet une vision sur les messages en temps réels sur les différents topics ainsi que des métriques sur la production et consommation de messages.
